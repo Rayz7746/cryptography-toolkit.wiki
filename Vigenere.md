@@ -5,7 +5,9 @@ This folder contains implementations of classical cryptographic methods, focusin
 ## Contents
 
 ### Vigenère Cipher
+
 **`vigenere.py`**
+
 * Complete implementation of the Vigenère cipher
 * Features:
   * Encryption: Maps plaintext letters by shifting according to keyword
@@ -14,20 +16,25 @@ This folder contains implementations of classical cryptographic methods, focusin
   * File handling for input and output
 
 ### Cryptanalysis Tools
+
 **`kasiski_distance.py`**
+
 * Implements the Kasiski examination technique
 * Identifies repeated trigrams (3-letter sequences) in ciphertext
 * Calculates distances between repetitions to determine key length
 * Outputs analysis showing that most distances are multiples of 5 (suggesting key length of 5)
 
 **`kasiski_frequency.py`**
+
 * Frequency analysis tool for Vigenère cryptanalysis
 * Splits ciphertext into streams based on key length position
 * Counts letter frequencies in each stream
 * Helps determine the actual encryption key by comparing to standard English frequencies
 
 ### Substitution Cipher
+
 **`substitution.py`**
+
 * Implementation of a monoalphabetic substitution cipher decoder
 * Features:
   * Frequency analysis for single letters
@@ -36,6 +43,7 @@ This folder contains implementations of classical cryptographic methods, focusin
   * Example decryption with explanation
 
 ### Sample Files
+
 * **`kasiski.txt`**: Sample ciphertext for Kasiski examination
 * **`sub-text.txt`**: Encrypted text for substitution cipher analysis
 * **`vig-cipher.txt`**: Contains ciphertext/key pairs for Vigenère decryption
@@ -45,24 +53,31 @@ This folder contains implementations of classical cryptographic methods, focusin
 ## Usage
 
 ### Vigenère Cipher
+
 To encrypt plaintext:
+
 1. Add pairs of plaintext and keys to `vig-plain.txt` (alternating lines)
 2. Run `vigenere.py`
 3. The program outputs encrypted text for each pair
 
 To decrypt ciphertext:
+
 1. Add pairs of ciphertext and keys to `vig-cipher.txt` (alternating lines)
 2. Run `vigenere.py`
 3. The program outputs decrypted text for each pair
 
 ### Breaking Vigenère Cipher
+
 The process uses two steps:
+
 1. Run `kasiski_distance.py` to identify potential key length
 2. Run `kasiski_frequency.py` to analyze letter distributions and determine the actual key
 3. Use the discovered key with `vigenere.py` to decrypt the message
 
 ### Substitution Cipher
+
 To decrypt a substitution cipher:
+
 1. Place encrypted text in `sub-text.txt`
 2. Run `substitution.py`
 3. Analyze frequency distributions
