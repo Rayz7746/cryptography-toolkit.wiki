@@ -8,7 +8,7 @@ This repository is a collection of cryptographic algorithms and techniques imple
   
   - `de.py`: Common utility functions for character manipulation and text handling
 
-- **[1_Vigenere_and_Substitution](Vigenere)/**: Classical cipher implementations
+- [**1_Vigenere_and_Substitution/**](Vigenere): Classical cipher implementations
   
   - `vigenere.py`: Implementation of the Vigenère cipher
   - `substitution.py`: Implementation of substitution cipher and its cryptanalysis
