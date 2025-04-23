@@ -7,7 +7,7 @@ This repository is a collection of cryptographic algorithms and techniques imple
 - **0_tools/**: Utility functions used across different modules
   - `de.py`: Common utility functions for character manipulation and text handling
 
-- **1_Vigenere_and_Substitution/**: Classical cipher implementations
+- **[1_Vigenere_and_Substitution](Vigenere.md)/**: Classical cipher implementations
   - `vigenere.py`: Implementation of the Vigenère cipher
   - `substitution.py`: Implementation of substitution cipher and its cryptanalysis
   - `kasiski_distance.py`: Kasiski examination for determining Vigenère key length
@@ -17,6 +17,11 @@ This repository is a collection of cryptographic algorithms and techniques imple
   - `q1a.py`: RC4 stream cipher implementation
   - `q1b.py`: Application of RC4 with character-based encoding
   - `q1c_d.py`: RC4 implementation with binary operations
+
+## Wiki Pages
+
+- [Vigenère Cipher](Vigenere.md): Details on the Vigenère cipher implementation and cryptanalysis
+<!-- - [Cryptanalysis Techniques](Cryptanalysis.md): Overview of cryptanalysis methods used in this repository -->
 
 ## Getting Started
 
