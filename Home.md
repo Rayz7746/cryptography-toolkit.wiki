@@ -15,15 +15,21 @@ This repository is a collection of cryptographic algorithms and techniques imple
   - `kasiski_distance.py`: Kasiski examination for determining Vigenère key length
   - `kasiski_frequency.py`: Frequency analysis for breaking Vigenère ciphers
 
-- **3_RC4_BlockCipher/**: Stream and block cipher implementations
+<!-- - **2_Big_O_and_Algorithm/**: (??) -->
+
+
+- [**3_RC4_BlockCipher/**](RC4): Stream and block cipher implementations
   
-  - `q1a.py`: RC4 stream cipher implementation
-  - `q1b.py`: Application of RC4 with character-based encoding
-  - `q1c_d.py`: RC4 implementation with binary operations
+  - `rc4.py`: Core implementation of the RC4 stream cipher algorithm
+  - `rc4_encryption.py`: Wrapper for the core RC4 implementation with various encoding formats
+  - `keystream_generator.py`: Specialized tool for analyzing RC4 keystreams
+  - `decipher_application.py`: Application demonstrating RC4 decryption
 
 ## Wiki Pages
 
 - [Vigenère Cipher](Vigenere): Details on the Vigenère cipher implementation and cryptanalysis
+
+- [RC4 Stream Cipher](RC4): Details on the RC4 stream cipher implementation and applications
   
   <!-- - [Cryptanalysis Techniques](Cryptanalysis.md): Overview of cryptanalysis methods used in this repository -->
 
