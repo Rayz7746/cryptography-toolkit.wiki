@@ -6,7 +6,7 @@ This repository is a collection of cryptographic algorithms and techniques imple
 
 - **0_tools/**: Utility functions used across different modules
   
-  - `de.py`: Common utility functions for character manipulation and text handling
+  - `de.py`: Collection of a variety of functions like common utility functions for character manipulation and text handling
 
 - [**1_Vigenere_and_Substitution/**](Vigenere): Classical cipher implementations
   
