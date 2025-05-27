@@ -12,7 +12,7 @@ This repository is a collection of cryptographic algorithms and techniques imple
   
   - `4_sha3.py`: Implementation of the SHA3 (Keccak) cryptographic hash function with all core transformation operations
 
-> Most Files are copied from folder so be sure to check other page of wiki to know the feature of class
+> Most files are copied from folder so be sure to check other page of wiki to know the feature of class
 
 - [**1_Vigenere_and_Substitution/**](Vigenere): Classical cipher implementations
   
