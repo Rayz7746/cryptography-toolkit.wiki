@@ -44,6 +44,8 @@ This repository is a collection of cryptographic algorithms and techniques imple
 
 - [Vigenère Cipher](Vigenere): Details on the Vigenère cipher implementation and cryptanalysis
 
+- [Binary Arithmetic and Modular Operations](Algorithm): Details on binary arithmetic operations, modular arithmetic, and their cryptographic applications
+
 - [RC4 Stream Cipher](RC4): Details on the RC4 stream cipher implementation and applications
   
 - [SHA-3 Hash Algorithm](SHA3): Details on the SHA-3 hash function implementation and core transformations
