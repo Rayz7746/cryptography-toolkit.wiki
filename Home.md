@@ -6,13 +6,13 @@ This repository is a collection of cryptographic algorithms and techniques imple
 
 - **0_tools/**: Utility functions and cryptographic implementations
 
-> Most Files are copied from folder so be sure to check other page of wiki to know the feature of class
-
   - `de.py`: Collection of utility functions for character manipulation and text handling and other strange functions
   
   - `3_rc4.py`: Implementation of the RC4 stream cipher algorithm with configurable parameters
   
   - `4_sha3.py`: Implementation of the SHA3 (Keccak) cryptographic hash function with all core transformation operations
+
+> Most Files are copied from folder so be sure to check other page of wiki to know the feature of class
 
 - [**1_Vigenere_and_Substitution/**](Vigenere): Classical cipher implementations
   
