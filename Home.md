@@ -33,6 +33,10 @@ This repository is a collection of cryptographic algorithms and techniques imple
   - `decipher_application.py`: Application demonstrating RC4 decryption
 
 - [**4_SHA3/**](SHA3): SHA-3 cryptographic hash function implementation
+
+<!-- - [**5_PaddingOracle/**] -->
+
+- [**6_bitcoin/**](SimpleBitcoin): A minimal Bitcoin-like UTXO ledger simulation using Python
   
   - `f_function.py`: Complete implementation of the SHA-3 hash function with all five transformation steps
   - `sha3_state_conversion.py`: Conversion utilities between linear arrays and 3D state arrays
@@ -49,6 +53,8 @@ This repository is a collection of cryptographic algorithms and techniques imple
 - [RC4 Stream Cipher](RC4): Details on the RC4 stream cipher implementation and applications
   
 - [SHA-3 Hash Algorithm](SHA3): Details on the SHA-3 hash function implementation and core transformations
+
+- [Simple BitCoin Simulation](SimpleBitcoin): Details on a minimal Bitcoin-like UTXO ledger simulation (simplecoin.py), including transactions, validation rules, mocked signatures, and example usage
 
 
   <!-- - [Cryptanalysis Techniques](Cryptanalysis.md): Overview of cryptanalysis methods used in this repository -->
